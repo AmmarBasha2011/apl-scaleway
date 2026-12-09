@@ -1,20 +1,20 @@
 {
-  "name": "scaleway",
-  "package": "scaleway",
-  "version": "1.0.0",
-  "title": "مكتبة scaleway — مكتبة scaleway للغة APL للغة APL",
-  "description": "مكتبة scaleway للغة APL. كلمات عربية للغة APL تلف حزمة scaleway.",
-  "entry": "scaleway_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scaleway"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scaleway"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scaleway"
+ "name": "scaleway",
+ "package": "scaleway",
+ "version": "1.0.0",
+ "title": "مكتبة scaleway للغة APL",
+ "description": "مكتبة scaleway للغة APL. كلمات عربية للغة APL تلف حزمة scaleway.",
+ "entry": "scaleway_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scaleway"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scaleway"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scaleway"
 }
