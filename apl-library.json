@@ -3,7 +3,7 @@
  "package": "scaleway",
  "version": "1.0.0",
  "title": "مكتبة scaleway للغة APL",
- "description": "مكتبة scaleway للغة APL. كلمات عربية للغة APL تلف حزمة scaleway.",
+ "description": "إدارة موارد السحابة عبر Scaleway بأسماء عربية: الحوسبة والتخزين.",
  "entry": "scaleway_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
